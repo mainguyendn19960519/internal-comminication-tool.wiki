@@ -23,9 +23,7 @@ It provide 3 main APIs:
           *  Use RTCPeerConnection and RTCDataChannel for voice call / video call or data sharing after a peer-to-peer connection.
 
 **4.  EXAMPLE ABOUT WEBRTC**
-
-![flow_webRTC__1_](/uploads/5d58939774a80d9cccb62184f3f34b55/flow_webRTC__1_.png)
-
+![](C:\Users\mai.t.nguyen\Downloads\flow_webRTC__1_.png)
 **1** - The first, we need a Server (Signaling). Server only transfer message
 
 **2** - R and M must know each other's address (same as skype id)
