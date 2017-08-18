@@ -24,7 +24,7 @@ It provide 3 main APIs:
 
 **4.  EXAMPLE ABOUT WEBRTC**
 
-![](http://192.168.122.24/dek-lab/dek-comm-tool/uploads/5d58939774a80d9cccb62184f3f34b55/flow_webRTC__1_.png)
+
 
 **1** - The first, we need a Server (Signaling). Server only transfer message
 
