@@ -24,7 +24,7 @@ It provide 3 main APIs:
 
 **4.  EXAMPLE ABOUT WEBRTC**
 
-![](C:\Users\mai.t.nguyen\Downloads\flow_webRTC__1_.png)
+C:/Users/mai.t.nguyen/Downloads/flow_webRTC__1_.png
 
 **1** - The first, we need a Server (Signaling). Server only transfer message
 
